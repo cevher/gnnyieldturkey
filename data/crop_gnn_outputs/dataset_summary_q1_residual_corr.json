@@ -1,0 +1,30 @@
+{
+  "n_rows": 1020,
+  "n_provinces": 51,
+  "year_min": 2004,
+  "year_max": 2023,
+  "n_years": 20,
+  "missing_by_column": {
+    "Maks Sıcaklık Ortalaması": 0,
+    "Min Sıcaklık Ortalaması": 0,
+    "Ortalama Nem": 0,
+    "Ortalama sıcaklık": 0,
+    "Toplam Yağış": 0,
+    "Toplam AZOT(N)": 0,
+    "Toplam FOSFOR (P2O5)": 0,
+    "Toplam POTAS (K2O)": 0,
+    "GSYH ($)": 0,
+    "İhracat ($)": 0,
+    "İthalat ($)": 0,
+    "lat": 0,
+    "lon": 0,
+    "northeast_lat": 0,
+    "northeast_lon": 0,
+    "southwest_lat": 0,
+    "southwest_lon": 0,
+    "Buğday(Durum hariç)": 0,
+    "Mısır": 0,
+    "Nohut": 0,
+    "Patates": 0
+  }
+}
