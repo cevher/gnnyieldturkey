@@ -1,0 +1,409 @@
+crop,holdout_start_year,holdout_end_year,province,year,actual,model_predicted,naive_lag1_predicted,best_non_naive_model,selected_feature_block,year_included,spatial_column
+chickpea,2022,2023,ADANA,2022,103.0,115.68135912717307,115.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ADANA,2023,105.0,111.74265849630163,103.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ADIYAMAN,2022,140.0,123.68310881043425,128.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ADIYAMAN,2023,151.0,129.83104584952488,140.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AFYONKARAHİSAR,2022,124.0,83.0762024637136,81.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AFYONKARAHİSAR,2023,101.0,114.8381835792902,124.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AKSARAY,2022,102.0,96.45233225549876,91.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AKSARAY,2023,118.0,102.85972258910638,102.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AMASYA,2022,182.0,97.80755431105067,85.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AMASYA,2023,160.0,159.40650138683827,182.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ANKARA,2022,137.0,106.45314144209009,105.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ANKARA,2023,116.0,130.38645282264622,137.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ANTALYA,2022,131.0,112.19340994565091,107.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ANTALYA,2023,140.0,138.30398475249027,131.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AYDIN,2022,113.0,114.18128424265464,120.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,AYDIN,2023,113.0,115.25720335019655,113.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BARTIN,2022,219.0,207.52484118098857,219.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BARTIN,2023,250.0,207.45311008341724,219.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BOLU,2022,108.0,93.7016026279025,92.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BOLU,2023,115.0,110.41835979795461,108.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BURDUR,2022,70.0,68.92064563032977,66.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BURDUR,2023,82.0,73.71150344341807,70.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BURSA,2022,121.0,137.2289918400168,139.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BURSA,2023,121.0,132.86626828889226,121.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BİLECİK,2022,132.0,149.52251737838594,158.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BİLECİK,2023,139.0,139.06797408545276,132.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BİNGÖL,2022,143.0,128.05430421440815,120.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,BİNGÖL,2023,168.0,142.68400562465067,143.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,DENİZLİ,2022,80.0,60.17794786025195,46.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,DENİZLİ,2023,82.0,82.44192486352587,80.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,EDİRNE,2022,216.0,151.7426268282266,177.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,EDİRNE,2023,212.0,186.80803547739634,216.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,GAZİANTEP,2022,116.0,127.08560331277016,117.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,GAZİANTEP,2023,137.0,120.8958241170887,116.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,GÜMÜŞHANE,2022,155.0,107.49596308640093,88.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,GÜMÜŞHANE,2023,141.0,140.44647696131315,155.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,GİRESUN,2022,117.0,82.81909273511503,75.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,GİRESUN,2023,111.0,114.78677953366538,117.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,HAKKARİ,2022,154.0,151.57731391591045,163.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,HAKKARİ,2023,124.0,151.0744397227362,154.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,HATAY,2022,215.0,212.09524828172846,234.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,HATAY,2023,214.0,208.17384489204537,215.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ISPARTA,2022,116.0,110.42141961971015,116.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ISPARTA,2023,129.0,115.79020865816219,116.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,IĞDIR,2022,72.0,112.56553053122013,112.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,IĞDIR,2023,80.0,83.70181781978053,72.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KAHRAMANMARAŞ,2022,133.0,130.99381435788388,136.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KAHRAMANMARAŞ,2023,146.0,130.45757875119563,133.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KARAMAN,2022,130.0,118.96389531562475,118.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KARAMAN,2023,128.0,126.85224147450946,130.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KASTAMONU,2022,217.0,185.58416259461924,205.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KASTAMONU,2023,250.0,200.54498057598124,217.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KAYSERİ,2022,118.0,125.1234295513964,128.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KAYSERİ,2023,138.0,122.21746186449899,118.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KIRIKKALE,2022,110.0,57.99349243830089,46.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KIRIKKALE,2023,95.0,97.32539515548831,110.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KIRKLARELİ,2022,133.0,136.15883376367307,145.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KIRKLARELİ,2023,131.0,132.44909165207793,133.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KIRŞEHİR,2022,134.0,114.72278483308243,107.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KIRŞEHİR,2023,163.0,126.7134694202265,134.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KOCAELİ,2022,93.0,98.57196195576012,100.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KOCAELİ,2023,80.0,99.2520959150195,93.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KONYA,2022,133.0,116.10302649942396,103.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KONYA,2023,149.0,134.10225576303094,133.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KÜTAHYA,2022,125.0,92.3292977617443,93.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,KÜTAHYA,2023,117.0,119.65878569031354,125.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MALATYA,2022,101.0,75.38292618835973,73.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MALATYA,2023,98.0,94.98895857542666,101.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MANİSA,2022,84.0,86.37219799425344,88.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MANİSA,2023,87.0,91.1288764657653,84.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MARDİN,2022,129.0,72.95388771081116,45.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MARDİN,2023,149.0,117.4574048233163,129.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MERSİN,2022,88.0,98.4425847630217,94.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MERSİN,2023,92.0,95.6962933155674,88.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MUĞLA,2022,180.0,187.0938392197661,189.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MUĞLA,2023,184.0,183.08955044502662,180.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MUŞ,2022,115.0,100.52844891184276,78.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,MUŞ,2023,120.0,119.8627282358846,115.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,NEVŞEHİR,2022,113.0,97.23416409246805,84.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,NEVŞEHİR,2023,124.0,112.79674464988038,113.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,NİĞDE,2022,101.0,78.22123920407874,66.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,NİĞDE,2023,107.0,99.87253259068856,101.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ORDU,2022,83.0,100.38334858919758,96.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ORDU,2023,78.0,89.72798573518568,83.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,SAKARYA,2022,149.0,156.61951771486682,157.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,SAKARYA,2023,136.0,158.85574249542415,149.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,SAMSUN,2022,114.0,121.84967442698454,117.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,SAMSUN,2023,99.0,119.45965857559976,114.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,TEKİRDAĞ,2022,224.0,164.63482016292235,178.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,TEKİRDAĞ,2023,151.0,204.26056513011034,224.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,TOKAT,2022,141.0,129.17266573841246,133.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,TOKAT,2023,132.0,133.2488808551992,141.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,UŞAK,2022,94.0,70.24274328733546,60.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,UŞAK,2023,110.0,94.23234426285597,94.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ZONGULDAK,2022,189.0,132.68253860583053,140.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ZONGULDAK,2023,162.0,167.23568793931497,189.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ÇORUM,2022,170.0,112.05929285354011,110.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ÇORUM,2023,136.0,148.6287868940288,170.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,İZMİR,2022,164.0,167.0701844787293,169.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,İZMİR,2023,157.0,170.44095734549313,164.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ŞANLIURFA,2022,107.0,112.67628130132721,107.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+chickpea,2022,2023,ŞANLIURFA,2023,129.0,111.22900394583019,107.0,Linear Regression,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ADANA,2022,1025.0,1107.6580323412948,1220.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ADANA,2023,1096.0,1091.2224449247044,1025.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ADIYAMAN,2022,821.0,809.927625103297,773.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ADIYAMAN,2023,1082.0,788.6344445940296,821.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AFYONKARAHİSAR,2022,1094.0,916.4186620251269,975.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AFYONKARAHİSAR,2023,1161.0,1016.7176327403306,1094.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AKSARAY,2022,1148.0,875.8753284530028,890.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AKSARAY,2023,1197.0,1009.9156121787744,1148.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AMASYA,2022,936.0,896.0368051127166,856.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AMASYA,2023,942.0,893.9922112839721,936.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ANKARA,2022,1028.0,972.0725450489107,955.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ANKARA,2023,1155.0,985.2887278525569,1028.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ANTALYA,2022,713.0,796.1008440098257,729.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ANTALYA,2023,682.0,708.3875255353515,713.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AYDIN,2022,888.0,931.891217126139,853.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,AYDIN,2023,971.0,894.8013489036645,888.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BARTIN,2022,138.0,147.13354151338913,127.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BARTIN,2023,114.0,140.1300690270982,138.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BOLU,2022,1016.0,878.6126922311531,938.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BOLU,2023,1385.0,951.3984944504039,1016.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BURDUR,2022,491.0,658.7190994134143,579.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BURDUR,2023,1007.0,596.3933170252394,491.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BURSA,2022,1085.0,947.0690637522935,886.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BURSA,2023,816.0,1012.8944993429085,1085.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BİLECİK,2022,620.0,267.20802037886443,243.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BİLECİK,2023,832.0,541.9331643703435,620.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BİNGÖL,2022,980.0,706.6276012295306,629.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,BİNGÖL,2023,600.0,835.1425602845964,980.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,DENİZLİ,2022,926.0,809.511778801405,745.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,DENİZLİ,2023,884.0,868.8318569823756,926.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,EDİRNE,2022,923.0,843.4719219059878,893.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,EDİRNE,2023,963.0,886.2720707141857,923.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,GAZİANTEP,2022,695.0,707.1645681260894,714.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,GAZİANTEP,2023,752.0,708.8386667236819,695.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,GÜMÜŞHANE,2022,54.0,104.56050757131753,70.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,GÜMÜŞHANE,2023,84.0,111.58134620490617,54.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,GİRESUN,2022,115.0,162.74016899821757,118.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,GİRESUN,2023,72.0,140.5810332664829,115.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,HAKKARİ,2022,217.0,121.12316615567026,128.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,HAKKARİ,2023,232.0,184.96409919390146,217.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,HATAY,2022,999.0,1028.8882338915646,1077.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,HATAY,2023,1022.0,993.136803349465,999.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ISPARTA,2022,343.0,294.52558137705694,274.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ISPARTA,2023,456.0,377.448812767627,343.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,IĞDIR,2022,865.0,751.5299385477088,823.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,IĞDIR,2023,907.0,805.1797078225811,865.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KAHRAMANMARAŞ,2022,903.0,823.6599676872493,859.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KAHRAMANMARAŞ,2023,712.0,840.6979357204889,903.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KARAMAN,2022,1148.0,942.6980846301981,937.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KARAMAN,2023,1149.0,993.8887484959491,1148.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KASTAMONU,2022,178.0,272.530900123303,238.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KASTAMONU,2023,313.0,264.2010480586328,178.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KAYSERİ,2022,1075.0,664.416932474029,700.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KAYSERİ,2023,946.0,980.6518169551913,1075.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KIRIKKALE,2022,739.0,726.4026943999365,676.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KIRIKKALE,2023,850.0,739.1620116438422,739.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KIRKLARELİ,2022,779.0,766.1517970853696,751.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KIRKLARELİ,2023,839.0,755.6953683403699,779.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KIRŞEHİR,2022,676.0,673.9216134966524,548.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KIRŞEHİR,2023,759.0,646.9490918180736,676.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KOCAELİ,2022,461.0,512.4890194057405,476.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KOCAELİ,2023,435.0,502.94506609001604,461.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KONYA,2022,1098.0,985.8075872710754,1016.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KONYA,2023,1102.0,1020.4575344176467,1098.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KÜTAHYA,2022,439.0,450.14697759114955,431.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,KÜTAHYA,2023,610.0,474.66732053279503,439.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MALATYA,2022,352.0,269.3603301884094,196.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MALATYA,2023,182.0,405.16858141829965,352.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MANİSA,2022,1026.0,968.9208541897177,990.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MANİSA,2023,1053.0,1002.4798899792931,1026.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MARDİN,2022,845.0,911.7298656618398,879.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MARDİN,2023,877.0,834.3488822526577,845.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MERSİN,2022,977.0,990.634352009937,955.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MERSİN,2023,1120.0,968.5681380748897,977.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MUĞLA,2022,609.0,669.6626839852867,639.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MUĞLA,2023,566.0,643.7675445087527,609.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MUŞ,2022,871.0,627.4103987420941,663.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,MUŞ,2023,208.0,795.1996843887547,871.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,NEVŞEHİR,2022,840.0,666.4844173773691,700.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,NEVŞEHİR,2023,829.0,829.0441684488247,840.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,NİĞDE,2022,828.0,799.9898722907543,800.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,NİĞDE,2023,932.0,784.7056773770323,828.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ORDU,2022,126.0,146.3679221012748,122.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ORDU,2023,137.0,135.09600008174877,126.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,SAKARYA,2022,948.0,940.5523792084283,940.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,SAKARYA,2023,811.0,943.5801241737613,948.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,SAMSUN,2022,445.0,436.55722803217856,354.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,SAMSUN,2023,384.0,456.4058001744288,445.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,TEKİRDAĞ,2022,663.0,610.9266960925054,638.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,TEKİRDAĞ,2023,561.0,645.9373856188517,663.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,TOKAT,2022,976.0,936.2195026330013,926.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,TOKAT,2023,966.0,909.2408969006581,976.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,UŞAK,2022,604.0,656.557086318579,560.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,UŞAK,2023,741.0,617.5300989015842,604.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ZONGULDAK,2022,206.0,221.1051219852043,178.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ZONGULDAK,2023,163.0,245.49394725960576,206.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ÇORUM,2022,600.0,631.0136422902859,560.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ÇORUM,2023,630.0,610.5304851785428,600.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,İZMİR,2022,857.0,947.2983243568181,845.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,İZMİR,2023,742.0,908.2398771690989,857.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ŞANLIURFA,2022,719.0,772.3963174478157,725.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+corn,2022,2023,ŞANLIURFA,2023,732.0,728.9862421658606,719.0,Random Forest,Basic + Lag + Spatial,True,spatial_knn_mean_lag1
+potato,2022,2023,ADANA,2022,3560.0,3750.7832850517625,3688.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ADANA,2023,3978.0,3675.232572549089,3560.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ADIYAMAN,2022,3620.0,3484.407682817822,3828.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ADIYAMAN,2023,3681.0,3591.802355779184,3620.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AFYONKARAHİSAR,2022,4051.0,3772.37815582265,3727.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AFYONKARAHİSAR,2023,3568.0,3978.957875964613,4051.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AKSARAY,2022,4237.0,4271.682609346028,4379.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AKSARAY,2023,4242.0,4236.057987990121,4237.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AMASYA,2022,4458.0,4313.434687142371,4338.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AMASYA,2023,4291.0,4326.427531006741,4458.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ANKARA,2022,3710.0,3656.592390229169,3514.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ANKARA,2023,3786.0,3779.539876785715,3710.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ANTALYA,2022,2708.0,3145.548979278754,2990.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ANTALYA,2023,3579.0,2913.1450558669594,2708.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AYDIN,2022,3185.0,3410.798052565348,3285.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,AYDIN,2023,3078.0,3264.4250748436607,3185.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BARTIN,2022,1510.0,1576.2738060394058,1549.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BARTIN,2023,1414.0,1550.537875087872,1510.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BOLU,2022,3042.0,2906.959205263169,2987.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BOLU,2023,2719.0,2977.362464746576,3042.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BURDUR,2022,2750.0,2779.875913101639,2684.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BURDUR,2023,2662.0,2843.117204143863,2750.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BURSA,2022,2941.0,2884.9852588269073,2898.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BURSA,2023,3017.0,2981.148169813004,2941.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BİLECİK,2022,2103.0,2239.286917365831,2347.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BİLECİK,2023,2103.0,2178.3751592647636,2103.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BİNGÖL,2022,1144.0,1574.4523871170227,1450.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,BİNGÖL,2023,1200.0,1302.8812414094043,1144.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,DENİZLİ,2022,2179.0,2513.9897498753053,2200.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,DENİZLİ,2023,2187.0,2394.1180119572673,2179.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,EDİRNE,2022,2211.0,2478.4526686717895,2396.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,EDİRNE,2023,2201.0,2347.1470944439952,2211.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,GAZİANTEP,2022,3519.0,3615.7044427242,3559.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,GAZİANTEP,2023,3324.0,3592.4724562436504,3519.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,GÜMÜŞHANE,2022,2296.0,2399.2778395468513,2347.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,GÜMÜŞHANE,2023,2436.0,2371.008463467896,2296.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,GİRESUN,2022,1385.0,1451.4917169891075,1390.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,GİRESUN,2023,1172.0,1457.6632834335346,1385.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,HAKKARİ,2022,642.0,904.7722382550362,683.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,HAKKARİ,2023,1200.0,870.1872732313161,642.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,HATAY,2022,3499.0,3863.4763892985093,3755.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,HATAY,2023,3404.0,3672.555375251682,3499.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ISPARTA,2022,2366.0,2721.0619043725205,2620.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ISPARTA,2023,2171.0,2562.7823224816743,2366.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,IĞDIR,2022,1833.0,2263.8735954531194,2170.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,IĞDIR,2023,2040.0,2067.3029444514477,1833.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KAHRAMANMARAŞ,2022,3319.0,3469.7854431110654,3492.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KAHRAMANMARAŞ,2023,3343.0,3402.380816561256,3319.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KARAMAN,2022,3539.0,3444.550997210543,3439.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KARAMAN,2023,3571.0,3524.8956652035904,3539.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KASTAMONU,2022,2825.0,2889.275180801559,2847.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KASTAMONU,2023,2819.0,2845.8403330367955,2825.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KAYSERİ,2022,4373.0,4318.632066973354,4438.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KAYSERİ,2023,4569.0,4335.62822469308,4373.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KIRIKKALE,2022,2976.0,3134.0357350602017,3471.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KIRIKKALE,2023,2764.0,3075.440027876516,2976.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KIRKLARELİ,2022,2223.0,2464.8003085227833,2438.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KIRKLARELİ,2023,2507.0,2344.5041016281384,2223.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KIRŞEHİR,2022,3042.0,3052.1169267387477,2975.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KIRŞEHİR,2023,3378.0,3100.3661357164883,3042.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KOCAELİ,2022,1767.0,2458.968761541157,2326.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KOCAELİ,2023,1619.0,2042.727525461799,1767.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KONYA,2022,4306.0,4380.816708848495,4278.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KONYA,2023,4282.0,4505.318568656383,4306.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KÜTAHYA,2022,2601.0,2828.363032892339,2733.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,KÜTAHYA,2023,2686.0,2768.847281467606,2601.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MALATYA,2022,3132.0,3203.8790796639046,3206.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MALATYA,2023,3096.0,3159.0388572360016,3132.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MANİSA,2022,2051.0,2225.666313156452,2035.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MANİSA,2023,2091.0,2198.668861695771,2051.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MARDİN,2022,3826.0,4281.872890927719,4372.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MARDİN,2023,4325.0,4023.465831111743,3826.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MERSİN,2022,4149.0,4176.784341480273,4221.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MERSİN,2023,4057.0,4141.227283656226,4149.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MUĞLA,2022,3589.0,3485.2012894698732,3393.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MUĞLA,2023,3379.0,3538.63465478977,3589.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MUŞ,2022,2839.0,2871.921673402499,2819.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,MUŞ,2023,2811.0,2842.8855318642327,2839.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,NEVŞEHİR,2022,3942.0,4269.844805813269,4321.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,NEVŞEHİR,2023,3794.0,4027.184069730006,3942.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,NİĞDE,2022,3855.0,3868.3886728573884,3919.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,NİĞDE,2023,3889.0,3865.787393543469,3855.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ORDU,2022,1260.0,1420.5630671250915,1307.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ORDU,2023,1214.0,1407.3596301770901,1260.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,SAKARYA,2022,3046.0,2989.169082213891,3025.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,SAKARYA,2023,2902.0,3048.495009046625,3046.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,SAMSUN,2022,2299.0,2348.1096681096624,2299.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,SAMSUN,2023,2127.0,2380.60372984661,2299.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,TEKİRDAĞ,2022,2304.0,2424.777268819342,2378.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,TEKİRDAĞ,2023,1868.0,2397.4952113635036,2304.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,TOKAT,2022,2542.0,2532.820515553725,2414.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,TOKAT,2023,2597.0,2586.4757980741324,2542.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,UŞAK,2022,3017.0,3176.6017151424226,3026.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,UŞAK,2023,3048.0,3075.8208242175883,3017.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ZONGULDAK,2022,1241.0,966.304122615667,877.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ZONGULDAK,2023,1072.0,1256.8634314310027,1241.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ÇORUM,2022,3227.0,3235.6111807566967,3218.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ÇORUM,2023,3447.0,3280.396694221565,3227.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,İZMİR,2022,3907.0,3883.535988950966,3980.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,İZMİR,2023,3842.0,3934.280728737348,3907.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ŞANLIURFA,2022,4320.0,3168.37717214609,2894.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+potato,2022,2023,ŞANLIURFA,2023,2689.0,4102.890800421361,4320.0,ElasticNet,Full,True,spatial_knn_mean_lag1
+wheat,2022,2023,ADANA,2022,385.0,413.63571988618264,446.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ADANA,2023,324.0,430.94686540809084,385.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ADIYAMAN,2022,307.0,315.82076236905675,311.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ADIYAMAN,2023,373.0,312.72400371350125,307.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AFYONKARAHİSAR,2022,323.0,249.5409895834351,220.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AFYONKARAHİSAR,2023,335.0,276.5667363741845,323.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AKSARAY,2022,368.0,319.3598982875784,309.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AKSARAY,2023,383.0,337.3036823020766,368.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AMASYA,2022,372.0,273.32835474222986,249.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AMASYA,2023,282.0,303.60697775382505,372.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ANKARA,2022,247.0,228.61361005766952,166.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ANKARA,2023,297.0,228.39488251234025,247.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ANTALYA,2022,276.0,274.40726458935524,249.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ANTALYA,2023,328.0,281.48997955774774,276.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AYDIN,2022,405.0,428.7985095220761,470.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,AYDIN,2023,427.0,434.32696118907035,405.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BARTIN,2022,141.0,159.0488415262568,156.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BARTIN,2023,112.0,157.6194657654039,141.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BOLU,2022,288.0,287.0919663009231,309.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BOLU,2023,303.0,299.75454379747214,288.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BURDUR,2022,221.0,245.4605251201371,209.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BURDUR,2023,266.0,234.45606944086757,221.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BURSA,2022,377.0,374.6124754653676,401.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BURSA,2023,302.0,392.6985577980056,377.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BİLECİK,2022,241.0,251.84812657506444,246.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BİLECİK,2023,234.0,253.71985970621705,241.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BİNGÖL,2022,247.0,243.79324820743946,212.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,BİNGÖL,2023,234.0,238.92578965984558,247.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,DENİZLİ,2022,316.0,267.99688449423513,171.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,DENİZLİ,2023,286.0,276.8871760858674,316.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,EDİRNE,2022,407.0,400.43816568611317,474.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,EDİRNE,2023,536.0,425.661790348609,407.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,GAZİANTEP,2022,347.0,405.3002182385886,402.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,GAZİANTEP,2023,441.0,387.03169056006664,347.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,GÜMÜŞHANE,2022,293.0,198.89420456348176,173.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,GÜMÜŞHANE,2023,269.0,235.51785383114492,293.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,GİRESUN,2022,275.0,127.22027040616011,42.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,GİRESUN,2023,136.0,282.70275346351633,275.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,HAKKARİ,2022,145.0,147.22008503226004,152.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,HAKKARİ,2023,296.0,157.15247075542257,145.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,HATAY,2022,381.0,414.33192153197865,457.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,HATAY,2023,325.0,415.77638804371395,381.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ISPARTA,2022,234.0,163.8119569588796,138.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ISPARTA,2023,270.0,203.67215043235794,234.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,IĞDIR,2022,366.0,280.1410757276976,307.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,IĞDIR,2023,317.0,319.553866552047,366.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KAHRAMANMARAŞ,2022,341.0,380.06034702519094,409.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KAHRAMANMARAŞ,2023,309.0,377.6492786567717,341.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KARAMAN,2022,213.0,241.55634288308752,213.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KARAMAN,2023,206.0,236.37760591448682,213.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KASTAMONU,2022,205.0,212.2900765603388,227.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KASTAMONU,2023,198.0,218.7443924961404,205.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KAYSERİ,2022,233.0,236.28904454286317,203.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KAYSERİ,2023,313.0,238.51561586495518,233.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KIRIKKALE,2022,225.0,191.67805270010788,119.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KIRIKKALE,2023,239.0,216.21302765610395,225.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KIRKLARELİ,2022,400.0,406.5056933986854,460.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KIRKLARELİ,2023,378.0,417.4354159928943,400.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KIRŞEHİR,2022,261.0,228.63664084650748,178.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KIRŞEHİR,2023,292.0,233.10166692174036,261.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KOCAELİ,2022,286.0,214.13109986800544,201.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KOCAELİ,2023,212.0,247.26445033563235,286.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KONYA,2022,335.0,318.5897785375516,276.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KONYA,2023,386.0,328.8657551592597,335.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KÜTAHYA,2022,223.0,227.65463001998435,243.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,KÜTAHYA,2023,201.0,246.02547589430364,223.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MALATYA,2022,204.0,186.56775695148343,145.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MALATYA,2023,272.0,194.99097603689722,204.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MANİSA,2022,257.0,284.0541202185331,276.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MANİSA,2023,250.0,281.7221764654073,257.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MARDİN,2022,368.0,367.79427860415285,336.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MARDİN,2023,386.0,362.2400513083445,368.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MERSİN,2022,270.0,289.9328137132453,294.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MERSİN,2023,224.0,292.2468717616529,270.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MUĞLA,2022,282.0,323.91952120856615,270.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MUĞLA,2023,293.0,300.7234907095197,282.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MUŞ,2022,276.0,196.3570965583875,161.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,MUŞ,2023,294.0,234.17528123382257,276.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,NEVŞEHİR,2022,250.0,209.3128970869476,165.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,NEVŞEHİR,2023,260.0,223.08908164200233,250.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,NİĞDE,2022,357.0,306.285692207625,271.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,NİĞDE,2023,335.0,316.41809008392687,357.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ORDU,2022,141.0,150.51606399418475,154.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ORDU,2023,169.0,156.58532559401058,141.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,SAKARYA,2022,330.0,311.2950448859875,375.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,SAKARYA,2023,277.0,346.639867627055,330.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,SAMSUN,2022,332.0,304.952017549597,352.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,SAMSUN,2023,236.0,328.5147170239534,332.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,TEKİRDAĞ,2022,421.0,448.53744575336634,534.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,TEKİRDAĞ,2023,351.0,463.1501545402267,421.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,TOKAT,2022,216.0,221.06711380484919,205.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,TOKAT,2023,155.0,218.3800730242999,216.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,UŞAK,2022,207.0,211.4456396136983,132.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,UŞAK,2023,267.0,203.79064612343308,207.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ZONGULDAK,2022,212.0,199.83890459255696,241.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ZONGULDAK,2023,208.0,216.71925228200593,212.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ÇORUM,2022,314.0,222.40492500007252,177.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ÇORUM,2023,293.0,250.61343988243232,314.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,İZMİR,2022,387.0,367.9080164233658,387.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,İZMİR,2023,445.0,397.28342908438447,387.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ŞANLIURFA,2022,332.0,386.0850429606314,383.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1
+wheat,2022,2023,ŞANLIURFA,2023,550.0,391.74204099984206,332.0,ElasticNet,Basic + Lag,True,spatial_knn_mean_lag1

@@ -1,0 +1,11 @@
+Clean v2 data audit
+Raw data file: C:\Users\efeoz\OneDrive\Desktop\Revizyon 2\new gnnverim\upload\Veriler_old.xlsx
+Sheet: Sayfa1
+Raw rows: 1020
+Raw columns: 23
+Available years: 2004-2023; [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
+Number of provinces after normalization: 51
+Province replacements: {'ANTAKYA': 'HATAY'}
+Included provinces: ADANA, ADIYAMAN, AFYONKARAHİSAR, AKSARAY, AMASYA, ANKARA, ANTALYA, AYDIN, BARTIN, BOLU, BURDUR, BURSA, BİLECİK, BİNGÖL, DENİZLİ, EDİRNE, GAZİANTEP, GÜMÜŞHANE, GİRESUN, HAKKARİ, HATAY, ISPARTA, IĞDIR, KAHRAMANMARAŞ, KARAMAN, KASTAMONU, KAYSERİ, KIRIKKALE, KIRKLARELİ, KIRŞEHİR, KOCAELİ, KONYA, KÜTAHYA, MALATYA, MANİSA, MARDİN, MERSİN, MUĞLA, MUŞ, NEVŞEHİR, NİĞDE, ORDU, SAKARYA, SAMSUN, TEKİRDAĞ, TOKAT, UŞAK, ZONGULDAK, ÇORUM, İZMİR, ŞANLIURFA
+Excluded provinces vs embedded official 81-province list: ARDAHAN, ARTVİN, AĞRI, BALIKESİR, BATMAN, BAYBURT, BİTLİS, DÜZCE, DİYARBAKIR, ELAZIĞ, ERZURUM, ERZİNCAN, ESKİŞEHİR, KARABÜK, KARS, KİLİS, OSMANİYE, RİZE, SİNOP, SİVAS, SİİRT, TRABZON, TUNCELİ, VAN, YALOVA, YOZGAT, ÇANAKKALE, ÇANKIRI, İSTANBUL, ŞIRNAK
+First usable years after lag construction: {"wheat": 2007, "corn": 2007, "chickpea": 2007, "potato": 2007}

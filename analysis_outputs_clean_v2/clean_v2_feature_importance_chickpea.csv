@@ -1,0 +1,24 @@
+crop,model,feature_block,feature,importance,importance_std,method
+chickpea,Linear Regression,Basic + Lag + Spatial,northeast_lon,185.52277997246847,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,southwest_lon,125.59589514663259,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,lon,64.48232224687996,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,southwest_lat,38.542823391358304,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,northeast_lat,37.55688868418077,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_lag1,25.510685290676417,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_roll3,4.24015938915443,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,gdp,3.6698340366751436,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,humidity,3.5940551418873343,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,export,3.4576228495037267,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_lag2,3.199044504610916,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,rainfall,2.9334910168467556,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,import,2.5996263979532745,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,tmin,2.3721755545356857,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,year,1.6667729484346214,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,spatial_knn_mean_lag1,1.5537877197298589,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,tavg,1.3195879480437123,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,tmax,1.1531472779155805,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,phosphorus,0.7372084346118357,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,lat,0.6627541615250347,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,potash,0.494801789029874,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,nitrogen,0.13258126633904307,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_chg1,0.004589292217971053,,absolute_standardized_coefficient

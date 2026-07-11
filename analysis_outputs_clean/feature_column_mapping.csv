@@ -1,0 +1,24 @@
+canonical_name,source_column,status
+province,İl,mapped
+year,Yıl,mapped
+gdp,GSYH ($),mapped
+export,İhracat ($),mapped
+import,İthalat ($),mapped
+tmax,Maks Sıcaklık Ortalaması,mapped
+tmin,Min Sıcaklık Ortalaması,mapped
+humidity,Ortalama Nem,mapped
+tavg,Ortalama sıcaklık,mapped
+rainfall,Toplam Yağış,mapped
+nitrogen,Toplam AZOT(N),mapped
+phosphorus,Toplam FOSFOR (P2O5),mapped
+potash,Toplam POTAS (K2O),mapped
+wheat,Buğday(Durum hariç),mapped
+corn,Mısır,mapped
+chickpea,Nohut,mapped
+potato,Patates,mapped
+lat,lat,mapped
+lon,lon,mapped
+northeast_lat,northeast_lat,mapped
+northeast_lon,northeast_lon,mapped
+southwest_lat,southwest_lat,mapped
+southwest_lon,southwest_lon,mapped

@@ -1,0 +1,23 @@
+crop,model,feature_block,feature,importance,importance_std,method
+wheat,ElasticNet,Basic + Lag,target_roll3,18.41393397157811,0.9219540158718847,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,target_lag2,14.473112861686662,0.7129283098118697,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,target_lag1,3.1843029494112463,0.3201879543996721,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,nitrogen,2.162844995774278,0.2629624819019478,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,import,0.8928384692861833,0.17372557980531614,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,export,0.8325971641229508,0.15816525600059989,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,tmin,0.5616219657108331,0.12095938401283947,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,target_chg1,0.5407026208040975,0.20296387099553834,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,phosphorus,0.5078545187145025,0.13798408171698662,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,tavg,0.27481801901997116,0.12834660678507348,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,gdp,0.20124662655087916,0.06284103861965792,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,humidity,0.08035159992395435,0.050417330422159574,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,year,0.07400669874955738,0.053006627024190456,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,tmax,0.07290585878706538,0.03519562383655593,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,potash,0.017125797585253365,0.012394042126145869,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,northeast_lat,0.01154535334065585,0.01714611586223652,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,southwest_lat,0.008729561519493955,0.015159651051799098,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,lat,0.006837132362369403,0.013096480801155528,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,northeast_lon,0.0016709192328690392,0.010112940829777907,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,lon,0.0,0.0,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,southwest_lon,0.0,0.0,permutation_importance_train_rmse_fallback
+wheat,ElasticNet,Basic + Lag,rainfall,-0.004402956699331639,0.010465806043190116,permutation_importance_train_rmse_fallback

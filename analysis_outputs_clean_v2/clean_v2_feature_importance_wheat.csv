@@ -1,0 +1,23 @@
+crop,model,feature_block,feature,importance,importance_std,method
+wheat,ElasticNet,Basic + Lag,target_roll3,29.62105588952581,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_lag2,25.62368156066208,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_lag1,11.407212371992504,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,nitrogen,9.68703810929332,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,import,5.889013126766628,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,export,5.880716911478113,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_chg1,5.011790417326449,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,phosphorus,4.244365659468928,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,tmin,4.223202845440993,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,tavg,3.8298211308647487,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,gdp,2.7421723840430485,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,humidity,1.8350056981468057,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,tmax,1.5969779747888302,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,year,1.4990965144661847,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,northeast_lat,0.6305263385964452,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,southwest_lat,0.5360008579892304,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,rainfall,0.4879799755396887,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,lat,0.4718001172921891,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,potash,0.45679132886805224,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,northeast_lon,0.2890060028449637,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,lon,0.0,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,southwest_lon,0.0,,absolute_standardized_coefficient

@@ -1,0 +1,16 @@
+Reproducibility report
+Python version: 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+Platform: Windows-11-10.0.26200-SP0
+pandas: 3.0.3
+numpy: 2.4.6
+sklearn: 1.8.0
+matplotlib: 3.10.9
+scipy: 1.17.1
+Random seed: 42
+Exact data file used: C:\Users\efeoz\OneDrive\Desktop\Revizyon 2\new gnnverim\upload\Veriler_old.xlsx
+Rows/provinces/years: 1020 rows; 51 provinces; 2004-2023
+Validation design: expanding-window temporal CV; minimum training window 10 usable years; test one next year.
+Feature blocks: ['Basic', 'Basic + Lag', 'Basic + Lag + Spatial', 'Full']
+Model list: Naive lag-1 plus ['Linear Regression', 'ElasticNet', 'Random Forest', 'HistGradientBoosting']; skipped: ['XGBoost unavailable', 'LightGBM unavailable', 'SHAP unavailable; permutation importance used']
+Hyperparameter tuning: none. Clean analysis used fixed hyperparameters, saved in clean_fixed_hyperparameters.csv.
+Transformations: median imputation; scaling for Linear Regression and ElasticNet only; no log transforms applied.

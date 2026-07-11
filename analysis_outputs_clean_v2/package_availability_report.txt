@@ -1,0 +1,22 @@
+Package availability report
+Before the full v2 run, Codex executed `python -m pip install xgboost lightgbm shap` because these packages were initially unavailable in the active Python environment; the pip command completed successfully.
+{
+  "xgboost": {
+    "initially_available": "True",
+    "install_attempted": "False",
+    "available_after_setup": "True",
+    "version": "3.3.0"
+  },
+  "lightgbm": {
+    "initially_available": "True",
+    "install_attempted": "False",
+    "available_after_setup": "True",
+    "version": "4.6.0"
+  },
+  "shap": {
+    "initially_available": "True",
+    "install_attempted": "False",
+    "available_after_setup": "True",
+    "version": "0.52.0"
+  }
+}

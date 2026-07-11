@@ -1,0 +1,20 @@
+Clean v2 reproducibility report
+Python version: 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+Platform: Windows-11-10.0.26200-SP0
+pandas: 3.0.3
+numpy: 2.4.6
+sklearn: 1.8.0
+matplotlib: 3.10.9
+scipy: 1.17.1
+xgboost: 3.3.0
+lightgbm: 4.6.0
+shap: 0.52.0
+Random seed: 42
+Exact data file used: C:\Users\efeoz\OneDrive\Desktop\Revizyon 2\new gnnverim\upload\Veriler_old.xlsx
+Rows/provinces/years: 1020 raw rows; 51 normalized provinces; 2004-2023
+Province normalization: {'ANTAKYA': 'HATAY'}
+Validation: expanding-window temporal CV; minimum training window 10; test next year.
+Feature blocks: ['Basic', 'Basic + Lag', 'Basic + Lag + Spatial', 'Full']
+Models: Naive lag-1 plus ['Linear Regression', 'ElasticNet', 'Random Forest', 'HistGradientBoosting', 'XGBoost', 'LightGBM']
+Package report: {"xgboost": {"initially_available": "True", "install_attempted": "False", "available_after_setup": "True", "version": "3.3.0"}, "lightgbm": {"initially_available": "True", "install_attempted": "False", "available_after_setup": "True", "version": "4.6.0"}, "shap": {"initially_available": "True", "install_attempted": "False", "available_after_setup": "True", "version": "0.52.0"}}
+Hyperparameter tuning: not used. Fixed hyperparameters saved in clean_v2_fixed_hyperparameters.csv.

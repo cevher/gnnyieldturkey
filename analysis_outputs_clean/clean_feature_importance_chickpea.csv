@@ -1,0 +1,24 @@
+crop,model,feature_block,feature,importance,importance_std,method
+chickpea,Linear Regression,Basic + Lag + Spatial,northeast_lon,243.9388157700252,2.3794633753782333,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,southwest_lon,159.37442372034516,1.2875514913842172,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,lon,73.5232345848623,0.6550515865375858,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,southwest_lat,37.66176991655682,0.7949175289708508,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,northeast_lat,35.87385749516234,1.09301092133449,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,target_lag1,20.854211157130322,0.7450043757170803,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,target_roll3,0.815268358840374,0.13855595782466806,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,gdp,0.6223613373229984,0.11189076054432207,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,humidity,0.5329326947437398,0.09867161672650573,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,export,0.5206068436775538,0.14689118554997654,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,target_lag2,0.4572096309833693,0.10836212090570947,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,rainfall,0.3856393479333722,0.11460192133546988,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,import,0.3529991150729703,0.13376533936715143,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,tmin,0.3094348458572977,0.06623191339106448,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,spatial_knn_mean_lag1,0.14247696405086502,0.04962960846624434,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,year,0.12587724062749714,0.051902551455129335,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,tmax,0.07534887158524128,0.014982702707824619,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,tavg,0.06873687302877478,0.050660009932272265,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,lat,0.03291318382318309,0.02517882913926038,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,phosphorus,0.026922229060986423,0.024870093182547095,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,potash,0.009187192488519713,0.01870504401924466,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,nitrogen,7.603124590183086e-05,0.004221686618018943,permutation_importance_train_rmse_fallback
+chickpea,Linear Regression,Basic + Lag + Spatial,target_chg1,6.873047560738144e-05,0.00014657613287822404,permutation_importance_train_rmse_fallback

@@ -1,0 +1,24 @@
+crop,model,feature_block,feature,importance,importance_std,method
+corn,Random Forest,Basic + Lag + Spatial,target_lag1,282.8376451103402,8.817157024415133,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,target_roll3,48.584276924490894,1.6252510095057546,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,year,8.001233387763918,0.4231112525878899,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,target_lag2,5.034176204813166,0.3261448344534715,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,gdp,4.618423746512968,0.4299501303587003,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,humidity,4.040979803123036,0.3290013138330729,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,tmax,3.2271098936324476,0.3122130909482818,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,import,3.1773023275604935,0.3637503173224383,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,potash,2.975584443475212,0.17076166745373617,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,spatial_knn_mean_lag1,2.846620865568773,0.21764065317387035,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,export,2.5205579648724687,0.19451973175518572,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,rainfall,2.5022118201777923,0.2666409568502332,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,tavg,2.48322611767039,0.18163970986722844,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,nitrogen,2.4217850437752224,0.1670524949648479,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,target_chg1,2.240961307017579,0.08673201555728971,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,phosphorus,1.756321328447062,0.11980502598401155,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,tmin,1.4549336258511332,0.14980527538970087,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,lon,0.600868053336562,0.11088822848521813,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,southwest_lon,0.5663869000501371,0.07068448028343594,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,northeast_lon,0.46486875443598663,0.03487497046386918,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,southwest_lat,0.43634331498216383,0.04932882374722125,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,northeast_lat,0.35619208075467695,0.038412659176435555,permutation_importance_train_rmse_fallback
+corn,Random Forest,Basic + Lag + Spatial,lat,0.31256945300436667,0.027347526093729247,permutation_importance_train_rmse_fallback

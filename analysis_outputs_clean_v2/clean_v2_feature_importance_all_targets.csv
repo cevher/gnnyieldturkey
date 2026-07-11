@@ -1,0 +1,97 @@
+crop,model,feature_block,feature,importance,importance_std,method
+chickpea,Linear Regression,Basic + Lag + Spatial,northeast_lon,185.52277997246847,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,southwest_lon,125.59589514663259,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,lon,64.48232224687996,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,southwest_lat,38.542823391358304,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,northeast_lat,37.55688868418077,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_lag1,25.510685290676417,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_roll3,4.24015938915443,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,gdp,3.6698340366751436,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,humidity,3.5940551418873343,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,export,3.4576228495037267,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_lag2,3.199044504610916,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,rainfall,2.9334910168467556,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,import,2.5996263979532745,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,tmin,2.3721755545356857,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,year,1.6667729484346214,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,spatial_knn_mean_lag1,1.5537877197298589,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,tavg,1.3195879480437123,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,tmax,1.1531472779155805,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,phosphorus,0.7372084346118357,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,lat,0.6627541615250347,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,potash,0.494801789029874,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,nitrogen,0.13258126633904307,,absolute_standardized_coefficient
+chickpea,Linear Regression,Basic + Lag + Spatial,target_chg1,0.004589292217971053,,absolute_standardized_coefficient
+corn,Random Forest,Basic + Lag + Spatial,target_lag1,203.919973345805,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,target_roll3,46.72458106418624,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,year,5.563511249038663,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,target_lag2,3.5647108329838706,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,gdp,2.9733377533376633,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,humidity,2.6096536230463916,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,tavg,2.563510381985328,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,nitrogen,2.3458052687993782,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,potash,2.1034608451529495,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,spatial_knn_mean_lag1,2.04418371915822,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,tmax,2.003067951197614,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,import,1.9034117381878406,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,export,1.6452557859201804,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,target_chg1,1.2909811057098872,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,rainfall,1.2377905056774066,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,phosphorus,1.0761926263002433,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,tmin,1.0268719863180586,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,southwest_lon,0.4984958332445738,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,lon,0.40738558698748484,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,northeast_lon,0.3974382354965584,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,southwest_lat,0.39369912159552567,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,lat,0.25912024604395606,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,northeast_lat,0.20408085586860517,,shap_tree_explainer_mean_abs
+potato,ElasticNet,Full,target_lag1,412.73299572429414,,absolute_standardized_coefficient
+potato,ElasticNet,Full,target_roll3,228.72938803302176,,absolute_standardized_coefficient
+potato,ElasticNet,Full,target_lag2,112.42423991684527,,absolute_standardized_coefficient
+potato,ElasticNet,Full,phosphorus,71.18889393545935,,absolute_standardized_coefficient
+potato,ElasticNet,Full,interaction_phosphorus_tavg,57.93017172628071,,absolute_standardized_coefficient
+potato,ElasticNet,Full,rainfall,57.8954345043274,,absolute_standardized_coefficient
+potato,ElasticNet,Full,interaction_humidity_tavg,40.48470109193241,,absolute_standardized_coefficient
+potato,ElasticNet,Full,tmin,39.8376072194501,,absolute_standardized_coefficient
+potato,ElasticNet,Full,interaction_nitrogen_rainfall,38.71491874338206,,absolute_standardized_coefficient
+potato,ElasticNet,Full,southwest_lat,37.8872858434106,,absolute_standardized_coefficient
+potato,ElasticNet,Full,target_chg1,37.23791952707985,,absolute_standardized_coefficient
+potato,ElasticNet,Full,year,25.536327830131512,,absolute_standardized_coefficient
+potato,ElasticNet,Full,import,22.573341841596555,,absolute_standardized_coefficient
+potato,ElasticNet,Full,humidity,20.43143965581056,,absolute_standardized_coefficient
+potato,ElasticNet,Full,lat,16.6311325788721,,absolute_standardized_coefficient
+potato,ElasticNet,Full,nitrogen,15.513579103604709,,absolute_standardized_coefficient
+potato,ElasticNet,Full,gdp,15.485625199091272,,absolute_standardized_coefficient
+potato,ElasticNet,Full,southwest_lon,11.519771408830868,,absolute_standardized_coefficient
+potato,ElasticNet,Full,spatial_knn_mean_lag1,11.441907428427509,,absolute_standardized_coefficient
+potato,ElasticNet,Full,interaction_rainfall_tmax,9.153038965185475,,absolute_standardized_coefficient
+potato,ElasticNet,Full,tmax,9.129538720897354,,absolute_standardized_coefficient
+potato,ElasticNet,Full,export,6.9631652054244215,,absolute_standardized_coefficient
+potato,ElasticNet,Full,northeast_lat,6.844916584633321,,absolute_standardized_coefficient
+potato,ElasticNet,Full,interaction_rainfall_tavg,5.515967146519532,,absolute_standardized_coefficient
+potato,ElasticNet,Full,lon,2.9560005147865884,,absolute_standardized_coefficient
+potato,ElasticNet,Full,potash,1.6454224887950726,,absolute_standardized_coefficient
+potato,ElasticNet,Full,northeast_lon,0.3986537528240233,,absolute_standardized_coefficient
+potato,ElasticNet,Full,tavg,0.38167622848653077,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_roll3,29.62105588952581,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_lag2,25.62368156066208,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_lag1,11.407212371992504,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,nitrogen,9.68703810929332,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,import,5.889013126766628,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,export,5.880716911478113,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,target_chg1,5.011790417326449,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,phosphorus,4.244365659468928,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,tmin,4.223202845440993,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,tavg,3.8298211308647487,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,gdp,2.7421723840430485,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,humidity,1.8350056981468057,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,tmax,1.5969779747888302,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,year,1.4990965144661847,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,northeast_lat,0.6305263385964452,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,southwest_lat,0.5360008579892304,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,rainfall,0.4879799755396887,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,lat,0.4718001172921891,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,potash,0.45679132886805224,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,northeast_lon,0.2890060028449637,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,lon,0.0,,absolute_standardized_coefficient
+wheat,ElasticNet,Basic + Lag,southwest_lon,0.0,,absolute_standardized_coefficient

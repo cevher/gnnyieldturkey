@@ -1,0 +1,24 @@
+crop,model,feature_block,feature,importance,importance_std,method
+corn,Random Forest,Basic + Lag + Spatial,target_lag1,203.919973345805,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,target_roll3,46.72458106418624,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,year,5.563511249038663,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,target_lag2,3.5647108329838706,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,gdp,2.9733377533376633,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,humidity,2.6096536230463916,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,tavg,2.563510381985328,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,nitrogen,2.3458052687993782,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,potash,2.1034608451529495,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,spatial_knn_mean_lag1,2.04418371915822,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,tmax,2.003067951197614,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,import,1.9034117381878406,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,export,1.6452557859201804,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,target_chg1,1.2909811057098872,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,rainfall,1.2377905056774066,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,phosphorus,1.0761926263002433,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,tmin,1.0268719863180586,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,southwest_lon,0.4984958332445738,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,lon,0.40738558698748484,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,northeast_lon,0.3974382354965584,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,southwest_lat,0.39369912159552567,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,lat,0.25912024604395606,,shap_tree_explainer_mean_abs
+corn,Random Forest,Basic + Lag + Spatial,northeast_lat,0.20408085586860517,,shap_tree_explainer_mean_abs

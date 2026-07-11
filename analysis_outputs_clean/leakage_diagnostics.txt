@@ -1,0 +1,10 @@
+wheat: target_chg1 formula, lag2 missingness, predictor exclusions, and lagged spatial features passed.
+corn: target_chg1 formula, lag2 missingness, predictor exclusions, and lagged spatial features passed.
+chickpea: target_chg1 formula, lag2 missingness, predictor exclusions, and lagged spatial features passed.
+potato: target_chg1 formula, lag2 missingness, predictor exclusions, and lagged spatial features passed.
+Old engineered snapshot audited from git HEAD; leakage detected in old change features.
+wheat: wheat_chg1 matches current-year percentage change more than lag-only change (current_match=0.950, past_match=0.000); 51 rows have missing lag2 but non-missing change.
+corn: corn_chg1 matches current-year percentage change more than lag-only change (current_match=0.950, past_match=0.000); 51 rows have missing lag2 but non-missing change.
+chickpea: chickpea_chg1 matches current-year percentage change more than lag-only change (current_match=0.950, past_match=0.029); 51 rows have missing lag2 but non-missing change.
+potato: potato_chg1 matches current-year percentage change more than lag-only change (current_match=0.950, past_match=0.018); 51 rows have missing lag2 but non-missing change.
+Spatial KNN means are built from neighbor target_lag1 values keyed to the same target year, so they reference yield_{j,t-1}, not yield_{j,t}.

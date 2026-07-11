@@ -1,0 +1,4 @@
+chickpea: Linear Regression used absolute_standardized_coefficient.
+corn: Random Forest used shap_tree_explainer_mean_abs.
+potato: ElasticNet used absolute_standardized_coefficient.
+wheat: ElasticNet used absolute_standardized_coefficient.

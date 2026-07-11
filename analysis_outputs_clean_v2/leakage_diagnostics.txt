@@ -1,0 +1,8 @@
+wheat: lag-only target_chg1, non-current-year change diagnostic, missing lag2 behavior, predictor exclusions, and lagged spatial features passed.
+corn: lag-only target_chg1, non-current-year change diagnostic, missing lag2 behavior, predictor exclusions, and lagged spatial features passed.
+chickpea: lag-only target_chg1, non-current-year change diagnostic, missing lag2 behavior, predictor exclusions, and lagged spatial features passed.
+potato: lag-only target_chg1, non-current-year change diagnostic, missing lag2 behavior, predictor exclusions, and lagged spatial features passed.
+Temporal CV folds passed: every train_end_year is earlier than test_year.
+Holdout checks passed: every fitted model trains only on years before the holdout window.
+Old leakage confirmed from git HEAD:analysis_outputs/engineered_dataset_snapshot.csv: wheat wheat_chg1: current_match=0.950, past_match=0.000, missing_lag2_with_change=51; corn corn_chg1: current_match=0.950, past_match=0.000, missing_lag2_with_change=51; chickpea chickpea_chg1: current_match=0.950, past_match=0.029, missing_lag2_with_change=51; potato potato_chg1: current_match=0.950, past_match=0.018, missing_lag2_with_change=51
+Spatial KNN means use neighbor target_lag1 values keyed to target year t, therefore yield_{j,t-1}.

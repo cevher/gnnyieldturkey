@@ -1,0 +1,9 @@
+crop,comparison,metric,model_a,feature_block_a,model_b,feature_block_b,mean_rmse_a,mean_rmse_b,paired_mean_difference_a_minus_b,matched_pairs_effect_size,p_value,test,bootstrap_ci95_low,bootstrap_ci95_high,n_folds,mean_mae_a,mean_mae_b
+chickpea,best_non_naive_vs_naive,rmse,Linear Regression,Basic + Lag + Spatial,Naive lag-1,Basic,22.30003468075251,23.138860440527058,-0.8388257597745467,-0.4105158131729352,0.375,wilcoxon,-2.1937533051432414,0.5693861600043818,7,,
+chickpea,best_non_naive_vs_naive,mae,Linear Regression,Basic + Lag + Spatial,Naive lag-1,Basic,,,-0.3711154078503921,-0.27066722073558785,0.21875,wilcoxon,-1.3313200287451001,0.5681433397615062,7,15.77734397590311,16.1484593837535
+corn,best_non_naive_vs_naive,rmse,Random Forest,Basic + Lag + Spatial,Naive lag-1,Basic,123.04598378778853,123.77544485322392,-0.729461065435361,-0.08822183586984542,0.8125,wilcoxon,-6.048668709474153,5.388869906639786,7,,
+corn,best_non_naive_vs_naive,mae,Random Forest,Basic + Lag + Spatial,Naive lag-1,Basic,,,1.7924291961399734,0.19681725051286345,0.375,wilcoxon,-4.552475522483476,8.00951457731566,7,84.44509026056573,82.65266106442577
+potato,best_non_naive_vs_naive,rmse,ElasticNet,Full,Naive lag-1,Basic,312.0668920151688,301.61830521159374,10.448586803575113,0.41196699225616806,0.375,wilcoxon,-7.066398539830653,28.479509756943123,7,,
+potato,best_non_naive_vs_naive,mae,ElasticNet,Full,Naive lag-1,Basic,,,22.15786022447229,1.2079037227707332,0.015625,wilcoxon,10.362424823381266,35.44411251496499,7,209.17466694716137,187.0168067226891
+wheat,best_non_naive_vs_naive,rmse,ElasticNet,Basic + Lag,Naive lag-1,Basic,41.06919064802346,47.09049838325759,-6.021307735234134,-0.6065641889735832,0.046875,wilcoxon,-13.88993287137581,-1.0629430819493078,7,,
+wheat,best_non_naive_vs_naive,mae,ElasticNet,Basic + Lag,Naive lag-1,Basic,,,-3.1111672478420678,-0.31045592152540874,0.6875,wilcoxon,-10.637859724606448,2.2341511360283275,7,32.359420987452054,35.470588235294116
